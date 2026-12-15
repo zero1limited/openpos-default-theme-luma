@@ -69,6 +69,13 @@
                                                                 <item name="componentDisabled" xsi:type="boolean">true</item>
                                                             </item>
                                                         </item>
+                                                        <!-- Remove Adobe Payment Services express payments (PayPal, Google Pay, Apple Pay buttons), not used on a till.
+                                                             Its own removal misses the billing step, used by virtual (till) quotes, so the empty container showed. -->
+                                                        <item name="payment-services-express-payments" xsi:type="array">
+                                                            <item name="config" xsi:type="array">
+                                                                <item name="componentDisabled" xsi:type="boolean">true</item>
+                                                            </item>
+                                                        </item>
                                                     </item>
                                                 </item>
                                             </item>
@@ -82,6 +89,14 @@
 
                                                         <!-- Remove billing-step email -->
                                                         <item name="customer-email" xsi:type="array">
+                                                            <item name="config" xsi:type="array">
+                                                                <item name="componentDisabled" xsi:type="boolean">true</item>
+                                                            </item>
+                                                        </item>
+
+                                                        <!-- Remove Adobe Payment Services express payments (PayPal, Google Pay, Apple Pay buttons), not used on a till.
+                                                             Its own removal misses the billing step, used by virtual (till) quotes, so the empty container showed. -->
+                                                        <item name="payment-services-express-payments" xsi:type="array">
                                                             <item name="config" xsi:type="array">
                                                                 <item name="componentDisabled" xsi:type="boolean">true</item>
                                                             </item>
